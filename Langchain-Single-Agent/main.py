@@ -18,6 +18,8 @@ from langchain.agents import (
 
 from langchain import hub
 
+import utils.transport
+import utils.session
 # ==========================================
 # LOAD ENV VARIABLES
 # ==========================================
