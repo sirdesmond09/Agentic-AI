@@ -1,1 +1,3 @@
 LangGraph-Code/.env
+node_modules
+.env
